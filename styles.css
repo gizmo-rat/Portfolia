@@ -1,0 +1,81 @@
+html {
+    height: 1000px;
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
+h1 {
+    padding: 1rem;
+    font-size: 48px;
+}
+
+button {
+    height: 30px;
+    width: 120px;
+    padding: 0px;
+    border: 2px solid aliceblue;
+    border-radius: 5%;
+    color:aliceblue;
+    background-color:rgb(12, 28, 31);
+    font-family: 'Roboto', sans-serif;
+    margin: 10px;
+}
+
+button:hover {
+    height: 50px;
+    width: 160px;
+    border: 3px solid aliceblue;
+    background-color:rgb(27, 75, 84);
+    margin: 0px;
+    transition: .1s ease all;
+}
+
+.selector {
+    height: 50px;
+    width: 150px;
+}
+
+.centered-div {
+    height: 30vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    color:aliceblue;
+    font-family: 'Roboto', sans-serif;
+    background-color:rgb(19, 36, 36);
+    
+
+}
+
+.top-section {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    justify-content: space-between;
+    background-color:rgb(12, 28, 31);
+    width: 99vw;
+}
+
+.right-side {
+    padding : 3rem;
+    display : grid;
+    
+}
+
+.mid-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+    
+    border: 1px solid aliceblue;
+    border-radius: 10px;
+    overflow: clip;
+    scroll-behavior: smooth;
+    padding: 2vw;
+    width: 1fr;
+    height: 1fr;
+    /*height: auto;
+    min-height: 80vh;   */
+}
